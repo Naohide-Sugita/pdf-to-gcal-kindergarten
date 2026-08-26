@@ -1,0 +1,23 @@
+# 本番コード・スキーマ（学習用 Git には含めない）
+gas/
+schema/
+samples/
+data/
+tests/
+docs/setup-gas.md
+.env.example
+
+# 秘密情報・ローカル設定
+.env
+gas/.clasp.json
+credentials.json
+token.json
+
+# 画像加工スクリプト（ローカルのみ）
+scripts/
+
+# Python / OS
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
