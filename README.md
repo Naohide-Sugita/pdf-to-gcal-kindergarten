@@ -1,6 +1,6 @@
 # 園だより PDF → Google カレンダー
 
-幼稚園のお知らせ PDF を Gemini で解析し、Gmail で確認したうえで Google カレンダーに反映する **Google Apps Script（GAS）** の個人向けツール。
+幼稚園のお知らせ（PDF）をGeminiで解析しタスク化。ウェブアプリ上で確認、必要に応じて編集したうえで Googleカレンダーに反映する **Google Apps Script（GAS）** の個人向けツール。
 
 > **学習用リポジトリ** — 設計の記録。実装コードは GitHub には含めない。
 
